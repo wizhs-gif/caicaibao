@@ -1,0 +1,8 @@
+@layer foundation, battle, draft, pages;
+@import url('./tokens.css');
+@import url('./foundation.css') layer(foundation);
+@import url('./battle.css') layer(battle);
+@import url('./draft.css') layer(draft);
+@import url('./pages.css') layer(pages);
+@import url('./results.css') layer(pages);
+@import url('./roster-motion.css') layer(pages);

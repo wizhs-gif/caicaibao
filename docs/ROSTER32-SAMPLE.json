@@ -1,0 +1,1391 @@
+{
+  "matches": [
+    {
+      "seed": "roster-sample-0",
+      "teams": {
+        "blue": [
+          "faker",
+          "sakiko",
+          "knight",
+          "zmjjkk",
+          "theshy"
+        ],
+        "red": [
+          "bin",
+          "anon",
+          "369",
+          "danking",
+          "tomori"
+        ]
+      },
+      "winner": "red",
+      "duration": 86.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-1",
+      "teams": {
+        "blue": [
+          "bin",
+          "anon",
+          "369",
+          "danking",
+          "tomori"
+        ],
+        "red": [
+          "jamie",
+          "chovy",
+          "jackeylove",
+          "uzi",
+          "mutsumi"
+        ]
+      },
+      "winner": "blue",
+      "duration": 77.8,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-2",
+      "teams": {
+        "blue": [
+          "jamie",
+          "chovy",
+          "jackeylove",
+          "uzi",
+          "mutsumi"
+        ],
+        "red": [
+          "sakiko",
+          "knight",
+          "zmjjkk",
+          "theshy",
+          "gojo"
+        ]
+      },
+      "winner": "blue",
+      "duration": 134.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-3",
+      "teams": {
+        "blue": [
+          "sakiko",
+          "knight",
+          "zmjjkk",
+          "theshy",
+          "gojo"
+        ],
+        "red": [
+          "anon",
+          "369",
+          "danking",
+          "tomori",
+          "chunli"
+        ]
+      },
+      "winner": "red",
+      "duration": 142.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-4",
+      "teams": {
+        "blue": [
+          "anon",
+          "369",
+          "danking",
+          "tomori",
+          "chunli"
+        ],
+        "red": [
+          "chovy",
+          "jackeylove",
+          "uzi",
+          "mutsumi",
+          "akuma"
+        ]
+      },
+      "winner": "red",
+      "duration": 51.7,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-5",
+      "teams": {
+        "blue": [
+          "chovy",
+          "jackeylove",
+          "uzi",
+          "mutsumi",
+          "akuma"
+        ],
+        "red": [
+          "knight",
+          "zmjjkk",
+          "theshy",
+          "gojo",
+          "mai"
+        ]
+      },
+      "winner": "red",
+      "duration": 38,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-6",
+      "teams": {
+        "blue": [
+          "knight",
+          "zmjjkk",
+          "theshy",
+          "gojo",
+          "mai"
+        ],
+        "red": [
+          "369",
+          "danking",
+          "tomori",
+          "chunli",
+          "kurumi"
+        ]
+      },
+      "winner": "red",
+      "duration": 166.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-7",
+      "teams": {
+        "blue": [
+          "369",
+          "danking",
+          "tomori",
+          "chunli",
+          "kurumi"
+        ],
+        "red": [
+          "jackeylove",
+          "uzi",
+          "mutsumi",
+          "akuma",
+          "taffy"
+        ]
+      },
+      "winner": "blue",
+      "duration": 164.6,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-8",
+      "teams": {
+        "blue": [
+          "jackeylove",
+          "uzi",
+          "mutsumi",
+          "akuma",
+          "taffy"
+        ],
+        "red": [
+          "zmjjkk",
+          "theshy",
+          "gojo",
+          "mai",
+          "jibo"
+        ]
+      },
+      "winner": "blue",
+      "duration": 84.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-9",
+      "teams": {
+        "blue": [
+          "zmjjkk",
+          "theshy",
+          "gojo",
+          "mai",
+          "jibo"
+        ],
+        "red": [
+          "danking",
+          "tomori",
+          "chunli",
+          "kurumi",
+          "dafeiyu"
+        ]
+      },
+      "winner": "blue",
+      "duration": 52.8,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-10",
+      "teams": {
+        "blue": [
+          "danking",
+          "tomori",
+          "chunli",
+          "kurumi",
+          "dafeiyu"
+        ],
+        "red": [
+          "uzi",
+          "mutsumi",
+          "akuma",
+          "taffy",
+          "machikane"
+        ]
+      },
+      "winner": "blue",
+      "duration": 146,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-11",
+      "teams": {
+        "blue": [
+          "uzi",
+          "mutsumi",
+          "akuma",
+          "taffy",
+          "machikane"
+        ],
+        "red": [
+          "theshy",
+          "gojo",
+          "mai",
+          "jibo",
+          "teio"
+        ]
+      },
+      "winner": "red",
+      "duration": 104.4,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-12",
+      "teams": {
+        "blue": [
+          "theshy",
+          "gojo",
+          "mai",
+          "jibo",
+          "teio"
+        ],
+        "red": [
+          "tomori",
+          "chunli",
+          "kurumi",
+          "dafeiyu",
+          "peashooter"
+        ]
+      },
+      "winner": "blue",
+      "duration": 55.8,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-13",
+      "teams": {
+        "blue": [
+          "tomori",
+          "chunli",
+          "kurumi",
+          "dafeiyu",
+          "peashooter"
+        ],
+        "red": [
+          "mutsumi",
+          "akuma",
+          "taffy",
+          "machikane",
+          "sunflower"
+        ]
+      },
+      "winner": "blue",
+      "duration": 158.6,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-14",
+      "teams": {
+        "blue": [
+          "mutsumi",
+          "akuma",
+          "taffy",
+          "machikane",
+          "sunflower"
+        ],
+        "red": [
+          "gojo",
+          "mai",
+          "jibo",
+          "teio",
+          "cherry"
+        ]
+      },
+      "winner": "red",
+      "duration": 79.4,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-15",
+      "teams": {
+        "blue": [
+          "gojo",
+          "mai",
+          "jibo",
+          "teio",
+          "cherry"
+        ],
+        "red": [
+          "chunli",
+          "kurumi",
+          "dafeiyu",
+          "peashooter",
+          "jerry"
+        ]
+      },
+      "winner": "blue",
+      "duration": 47.6,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-16",
+      "teams": {
+        "blue": [
+          "chunli",
+          "kurumi",
+          "dafeiyu",
+          "peashooter",
+          "jerry"
+        ],
+        "red": [
+          "akuma",
+          "taffy",
+          "machikane",
+          "sunflower",
+          "doraemon"
+        ]
+      },
+      "winner": "red",
+      "duration": 68.1,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-17",
+      "teams": {
+        "blue": [
+          "akuma",
+          "taffy",
+          "machikane",
+          "sunflower",
+          "doraemon"
+        ],
+        "red": [
+          "mai",
+          "jibo",
+          "teio",
+          "cherry",
+          "tom"
+        ]
+      },
+      "winner": "blue",
+      "duration": 80.6,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-18",
+      "teams": {
+        "blue": [
+          "mai",
+          "jibo",
+          "teio",
+          "cherry",
+          "tom"
+        ],
+        "red": [
+          "kurumi",
+          "dafeiyu",
+          "peashooter",
+          "jerry",
+          "kirby"
+        ]
+      },
+      "winner": "blue",
+      "duration": 57.1,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-19",
+      "teams": {
+        "blue": [
+          "kurumi",
+          "dafeiyu",
+          "peashooter",
+          "jerry",
+          "kirby"
+        ],
+        "red": [
+          "taffy",
+          "machikane",
+          "sunflower",
+          "doraemon",
+          "faker"
+        ]
+      },
+      "winner": "red",
+      "duration": 99.3,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-20",
+      "teams": {
+        "blue": [
+          "taffy",
+          "machikane",
+          "sunflower",
+          "doraemon",
+          "faker"
+        ],
+        "red": [
+          "jibo",
+          "teio",
+          "cherry",
+          "tom",
+          "bin"
+        ]
+      },
+      "winner": "blue",
+      "duration": 111.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-21",
+      "teams": {
+        "blue": [
+          "jibo",
+          "teio",
+          "cherry",
+          "tom",
+          "bin"
+        ],
+        "red": [
+          "dafeiyu",
+          "peashooter",
+          "jerry",
+          "kirby",
+          "jamie"
+        ]
+      },
+      "winner": "blue",
+      "duration": 75.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-22",
+      "teams": {
+        "blue": [
+          "dafeiyu",
+          "peashooter",
+          "jerry",
+          "kirby",
+          "jamie"
+        ],
+        "red": [
+          "machikane",
+          "sunflower",
+          "doraemon",
+          "faker",
+          "sakiko"
+        ]
+      },
+      "winner": "red",
+      "duration": 102.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-23",
+      "teams": {
+        "blue": [
+          "machikane",
+          "sunflower",
+          "doraemon",
+          "faker",
+          "sakiko"
+        ],
+        "red": [
+          "teio",
+          "cherry",
+          "tom",
+          "bin",
+          "anon"
+        ]
+      },
+      "winner": "blue",
+      "duration": 250.3,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-24",
+      "teams": {
+        "blue": [
+          "teio",
+          "cherry",
+          "tom",
+          "bin",
+          "anon"
+        ],
+        "red": [
+          "peashooter",
+          "jerry",
+          "kirby",
+          "jamie",
+          "chovy"
+        ]
+      },
+      "winner": "blue",
+      "duration": 88.7,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-25",
+      "teams": {
+        "blue": [
+          "peashooter",
+          "jerry",
+          "kirby",
+          "jamie",
+          "chovy"
+        ],
+        "red": [
+          "sunflower",
+          "doraemon",
+          "faker",
+          "sakiko",
+          "knight"
+        ]
+      },
+      "winner": "red",
+      "duration": 92,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-26",
+      "teams": {
+        "blue": [
+          "sunflower",
+          "doraemon",
+          "faker",
+          "sakiko",
+          "knight"
+        ],
+        "red": [
+          "cherry",
+          "tom",
+          "bin",
+          "anon",
+          "369"
+        ]
+      },
+      "winner": "blue",
+      "duration": 122.7,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-27",
+      "teams": {
+        "blue": [
+          "cherry",
+          "tom",
+          "bin",
+          "anon",
+          "369"
+        ],
+        "red": [
+          "jerry",
+          "kirby",
+          "jamie",
+          "chovy",
+          "jackeylove"
+        ]
+      },
+      "winner": "blue",
+      "duration": 124.7,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-28",
+      "teams": {
+        "blue": [
+          "jerry",
+          "kirby",
+          "jamie",
+          "chovy",
+          "jackeylove"
+        ],
+        "red": [
+          "doraemon",
+          "faker",
+          "sakiko",
+          "knight",
+          "zmjjkk"
+        ]
+      },
+      "winner": "red",
+      "duration": 112.3,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-29",
+      "teams": {
+        "blue": [
+          "doraemon",
+          "faker",
+          "sakiko",
+          "knight",
+          "zmjjkk"
+        ],
+        "red": [
+          "tom",
+          "bin",
+          "anon",
+          "369",
+          "danking"
+        ]
+      },
+      "winner": "blue",
+      "duration": 92.9,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-30",
+      "teams": {
+        "blue": [
+          "tom",
+          "bin",
+          "anon",
+          "369",
+          "danking"
+        ],
+        "red": [
+          "kirby",
+          "jamie",
+          "chovy",
+          "jackeylove",
+          "uzi"
+        ]
+      },
+      "winner": "blue",
+      "duration": 132.1,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-31",
+      "teams": {
+        "blue": [
+          "kirby",
+          "jamie",
+          "chovy",
+          "jackeylove",
+          "uzi"
+        ],
+        "red": [
+          "faker",
+          "sakiko",
+          "knight",
+          "zmjjkk",
+          "theshy"
+        ]
+      },
+      "winner": "red",
+      "duration": 77.9,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-32",
+      "teams": {
+        "blue": [
+          "faker",
+          "chovy",
+          "bin",
+          "jamie",
+          "sakiko"
+        ],
+        "red": [
+          "anon",
+          "knight",
+          "369",
+          "jackeylove",
+          "zmjjkk"
+        ]
+      },
+      "winner": "blue",
+      "duration": 51.3,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-33",
+      "teams": {
+        "blue": [
+          "faker",
+          "knight",
+          "bin",
+          "jamie",
+          "sakiko"
+        ],
+        "red": [
+          "anon",
+          "chovy",
+          "369",
+          "jackeylove",
+          "zmjjkk"
+        ]
+      },
+      "winner": "blue",
+      "duration": 48.7,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-34",
+      "teams": {
+        "blue": [
+          "bin",
+          "369",
+          "faker",
+          "jamie",
+          "sakiko"
+        ],
+        "red": [
+          "anon",
+          "chovy",
+          "knight",
+          "jackeylove",
+          "zmjjkk"
+        ]
+      },
+      "winner": "blue",
+      "duration": 76.9,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-35",
+      "teams": {
+        "blue": [
+          "bin",
+          "theshy",
+          "faker",
+          "jamie",
+          "sakiko"
+        ],
+        "red": [
+          "anon",
+          "chovy",
+          "knight",
+          "369",
+          "jackeylove"
+        ]
+      },
+      "winner": "blue",
+      "duration": 46.1,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-36",
+      "teams": {
+        "blue": [
+          "jackeylove",
+          "uzi",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "369"
+        ]
+      },
+      "winner": "blue",
+      "duration": 116.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-37",
+      "teams": {
+        "blue": [
+          "zmjjkk",
+          "danking",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "369"
+        ]
+      },
+      "winner": "red",
+      "duration": 131.5,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-38",
+      "teams": {
+        "blue": [
+          "theshy",
+          "369",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "jackeylove"
+        ]
+      },
+      "winner": "blue",
+      "duration": 48.8,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-39",
+      "teams": {
+        "blue": [
+          "sakiko",
+          "anon",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "chovy",
+          "knight",
+          "369",
+          "jackeylove",
+          "zmjjkk"
+        ]
+      },
+      "winner": "red",
+      "duration": 64.8,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-40",
+      "teams": {
+        "blue": [
+          "sakiko",
+          "tomori",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "anon",
+          "chovy",
+          "knight",
+          "369",
+          "jackeylove"
+        ]
+      },
+      "winner": "blue",
+      "duration": 82.7,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-41",
+      "teams": {
+        "blue": [
+          "sakiko",
+          "mutsumi",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "anon",
+          "chovy",
+          "knight",
+          "369",
+          "jackeylove"
+        ]
+      },
+      "winner": "red",
+      "duration": 72.2,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-42",
+      "teams": {
+        "blue": [
+          "anon",
+          "taffy",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "chovy",
+          "knight",
+          "369",
+          "jackeylove"
+        ]
+      },
+      "winner": "blue",
+      "duration": 155.4,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-43",
+      "teams": {
+        "blue": [
+          "gojo",
+          "akuma",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "369"
+        ]
+      },
+      "winner": "red",
+      "duration": 144.8,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-44",
+      "teams": {
+        "blue": [
+          "chunli",
+          "jamie",
+          "faker",
+          "bin",
+          "sakiko"
+        ],
+        "red": [
+          "anon",
+          "chovy",
+          "knight",
+          "369",
+          "jackeylove"
+        ]
+      },
+      "winner": "blue",
+      "duration": 64.9,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-45",
+      "teams": {
+        "blue": [
+          "kurumi",
+          "dafeiyu",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "369"
+        ]
+      },
+      "winner": "red",
+      "duration": 205.6,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-46",
+      "teams": {
+        "blue": [
+          "peashooter",
+          "sunflower",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "369"
+        ]
+      },
+      "winner": "blue",
+      "duration": 124.7,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-47",
+      "teams": {
+        "blue": [
+          "tom",
+          "jerry",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "369"
+        ]
+      },
+      "winner": "red",
+      "duration": 42,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-48",
+      "teams": {
+        "blue": [
+          "machikane",
+          "teio",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "369"
+        ]
+      },
+      "winner": "red",
+      "duration": 187.7,
+      "reason": "elimination"
+    },
+    {
+      "seed": "roster-sample-49",
+      "teams": {
+        "blue": [
+          "kirby",
+          "doraemon",
+          "faker",
+          "bin",
+          "jamie"
+        ],
+        "red": [
+          "sakiko",
+          "anon",
+          "chovy",
+          "knight",
+          "369"
+        ]
+      },
+      "winner": "red",
+      "duration": 111.5,
+      "reason": "elimination"
+    }
+  ],
+  "characters": {
+    "369": {
+      "appearances": 28,
+      "wins": 17,
+      "skills": 261,
+      "ultimates": 133,
+      "passiveTriggers": 370
+    },
+    "faker": {
+      "appearances": 28,
+      "wins": 19,
+      "skills": 209,
+      "ultimates": 27,
+      "passiveTriggers": 0
+    },
+    "bin": {
+      "appearances": 28,
+      "wins": 16,
+      "skills": 173,
+      "ultimates": 104,
+      "passiveTriggers": 0
+    },
+    "jamie": {
+      "appearances": 28,
+      "wins": 11,
+      "skills": 135,
+      "ultimates": 71,
+      "passiveTriggers": 0
+    },
+    "sakiko": {
+      "appearances": 28,
+      "wins": 19,
+      "skills": 392,
+      "ultimates": 103,
+      "passiveTriggers": 0
+    },
+    "anon": {
+      "appearances": 28,
+      "wins": 14,
+      "skills": 284,
+      "ultimates": 47,
+      "passiveTriggers": 0
+    },
+    "chovy": {
+      "appearances": 28,
+      "wins": 11,
+      "skills": 103,
+      "ultimates": 48,
+      "passiveTriggers": 268
+    },
+    "knight": {
+      "appearances": 28,
+      "wins": 15,
+      "skills": 131,
+      "ultimates": 24,
+      "passiveTriggers": 146
+    },
+    "jackeylove": {
+      "appearances": 21,
+      "wins": 6,
+      "skills": 43,
+      "ultimates": 20,
+      "passiveTriggers": 43
+    },
+    "zmjjkk": {
+      "appearances": 15,
+      "wins": 6,
+      "skills": 69,
+      "ultimates": 4,
+      "passiveTriggers": 6
+    },
+    "danking": {
+      "appearances": 11,
+      "wins": 7,
+      "skills": 17,
+      "ultimates": 3,
+      "passiveTriggers": 22
+    },
+    "uzi": {
+      "appearances": 11,
+      "wins": 4,
+      "skills": 80,
+      "ultimates": 42,
+      "passiveTriggers": 84
+    },
+    "theshy": {
+      "appearances": 12,
+      "wins": 7,
+      "skills": 22,
+      "ultimates": 5,
+      "passiveTriggers": 16
+    },
+    "tomori": {
+      "appearances": 11,
+      "wins": 8,
+      "skills": 151,
+      "ultimates": 42,
+      "passiveTriggers": 191
+    },
+    "mutsumi": {
+      "appearances": 11,
+      "wins": 3,
+      "skills": 74,
+      "ultimates": 13,
+      "passiveTriggers": 96
+    },
+    "gojo": {
+      "appearances": 11,
+      "wins": 6,
+      "skills": 92,
+      "ultimates": 27,
+      "passiveTriggers": 25
+    },
+    "chunli": {
+      "appearances": 11,
+      "wins": 6,
+      "skills": 94,
+      "ultimates": 52,
+      "passiveTriggers": 326
+    },
+    "akuma": {
+      "appearances": 11,
+      "wins": 4,
+      "skills": 29,
+      "ultimates": 10,
+      "passiveTriggers": 24
+    },
+    "mai": {
+      "appearances": 10,
+      "wins": 7,
+      "skills": 43,
+      "ultimates": 22,
+      "passiveTriggers": 43
+    },
+    "kurumi": {
+      "appearances": 11,
+      "wins": 4,
+      "skills": 33,
+      "ultimates": 7,
+      "passiveTriggers": 44
+    },
+    "taffy": {
+      "appearances": 11,
+      "wins": 6,
+      "skills": 120,
+      "ultimates": 44,
+      "passiveTriggers": 174
+    },
+    "jibo": {
+      "appearances": 10,
+      "wins": 7,
+      "skills": 64,
+      "ultimates": 35,
+      "passiveTriggers": 186
+    },
+    "dafeiyu": {
+      "appearances": 11,
+      "wins": 2,
+      "skills": 104,
+      "ultimates": 63,
+      "passiveTriggers": 186
+    },
+    "machikane": {
+      "appearances": 11,
+      "wins": 6,
+      "skills": 140,
+      "ultimates": 72,
+      "passiveTriggers": 275
+    },
+    "teio": {
+      "appearances": 11,
+      "wins": 7,
+      "skills": 95,
+      "ultimates": 17,
+      "passiveTriggers": 7
+    },
+    "peashooter": {
+      "appearances": 11,
+      "wins": 2,
+      "skills": 56,
+      "ultimates": 33,
+      "passiveTriggers": 37
+    },
+    "sunflower": {
+      "appearances": 11,
+      "wins": 9,
+      "skills": 169,
+      "ultimates": 66,
+      "passiveTriggers": 314
+    },
+    "cherry": {
+      "appearances": 10,
+      "wins": 6,
+      "skills": 25,
+      "ultimates": 10,
+      "passiveTriggers": 62
+    },
+    "jerry": {
+      "appearances": 11,
+      "wins": 0,
+      "skills": 41,
+      "ultimates": 14,
+      "passiveTriggers": 16
+    },
+    "doraemon": {
+      "appearances": 11,
+      "wins": 10,
+      "skills": 143,
+      "ultimates": 14,
+      "passiveTriggers": 80
+    },
+    "tom": {
+      "appearances": 11,
+      "wins": 5,
+      "skills": 110,
+      "ultimates": 32,
+      "passiveTriggers": 78
+    },
+    "kirby": {
+      "appearances": 11,
+      "wins": 0,
+      "skills": 100,
+      "ultimates": 64,
+      "passiveTriggers": 341
+    }
+  },
+  "interactions": {
+    "interaction_marked_combo": 1,
+    "interaction_top_lane_cover": 6,
+    "interaction_double_marksmen": 6,
+    "interaction_leverage_compute": 9,
+    "interaction_twin_mid_gods": 1,
+    "interaction_top_lane_brawl": 4,
+    "interaction_stage_accident": 10,
+    "interaction_scope_and_magazine": 1,
+    "interaction_spring_sunlight": 1,
+    "interaction_silent_understanding": 1,
+    "interaction_social_meltdown": 2,
+    "interaction_fighters_toast": 1,
+    "interaction_sunlight_supply": 2,
+    "interaction_miracle_relay": 1,
+    "interaction_four_dimensional_stomach": 1
+  },
+  "events": {
+    "battle_start": 50,
+    "synergy_trigger": 75,
+    "skill_cast": 3602,
+    "damage": 15480,
+    "debuff": 1068,
+    "mark": 525,
+    "control": 2596,
+    "buff": 2507,
+    "shield": 2713,
+    "passive_trigger": 3460,
+    "resource_change": 3370,
+    "cleanse": 774,
+    "heal": 2009,
+    "character_attack": 8362,
+    "ultimate_cast": 1268,
+    "character_death": 353,
+    "kill": 343,
+    "assist": 943,
+    "interaction_trigger": 47,
+    "special_dialogue": 47,
+    "execute": 18,
+    "battle_end": 50,
+    "sudden_death": 47,
+    "energy_steal": 160,
+    "summon_spawn": 238,
+    "summon_attack": 992,
+    "summon_expire": 236,
+    "character_revive": 21,
+    "self_destruct": 10,
+    "skill_copy": 101
+  },
+  "summary": {
+    "matches": 50,
+    "minSeconds": 38,
+    "maxSeconds": 250.3,
+    "allElimination": true,
+    "missingUltimate": [],
+    "missingInteraction": [
+      "上路生态",
+      "最强之间",
+      "永恒追逐"
+    ]
+  }
+}

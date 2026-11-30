@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KPQPSK3');</script>
+  <!-- End Google Tag Manager -->
+
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>豊川 祥子 | Character | TVアニメ「BanG Dream! Ave Mujica」公式サイト</title>
+<meta name="description" content="TVアニメ「BanG Dream! Ave Mujica」公式サイトのキャラクターページです。各配信プラットフォームにて好評配信中。"/>
+<meta property="og:url" content="https://anime.bang-dream.com/avemujica/character/sakiko/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="豊川 祥子 | Character | TVアニメ「BanG Dream! Ave Mujica」公式サイト"/>
+<meta property="og:site_name" content="TVアニメ「BanG Dream! Ave Mujica」公式サイト"/>
+<meta property="og:description" content="TVアニメ「BanG Dream! Ave Mujica」公式サイトのキャラクターページです。各配信プラットフォームにて好評配信中。"/>
+<meta property="og:image" content="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/ogp_6.jpg"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="豊川 祥子 | Character | TVアニメ「BanG Dream! Ave Mujica」公式サイト"/>
+<meta name="twitter:description" content="TVアニメ「BanG Dream! Ave Mujica」公式サイトのキャラクターページです。各配信プラットフォームにて好評配信中。"/>
+<meta name="twitter:image" content="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/ogp_6.jpg"/>
+<link rel="canonical" href="https://anime.bang-dream.com/avemujica/character/sakiko/"/>
+<link rel="shortcut icon" href="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/favicon.ico" type="image/vnd.microsoft.icon"/>
+<link rel="icon" href="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/favicon.ico" type="image/vnd.microsoft.icon"/>
+<link rel="apple-touch-icon" sizes="152x152" href="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/apple-touch-icon-152x152.png"/><meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
+<link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&amp;family=Noto+Sans+JP:wght@400;500;700;900&amp;family=Noto+Serif+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/css/common/lib.css?ver=20261130070248 "/><link rel="stylesheet" href="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/css/character/style.css?ver=20261130070248"/></head><body class="is-Loading"><!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPQPSK3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<svg display="none">
+  <defs>
+    <symbol id="svg-Twitter" width="46" height="38" viewBox="0 0 46 38">
+      <path d="M45.3 5.168a18.269 18.269 0 0 1-5.238 1.436 9.146 9.146 0 0 0 4.011-5.049 18.212 18.212 0 0 1-5.793 2.213 9.126 9.126 0 0 0-15.545 8.323A25.906 25.906 0 0 1 3.931 2.558a9.119 9.119 0 0 0-1.234 4.586 9.126 9.126 0 0 0 4.058 7.595 9.1 9.1 0 0 1-4.132-1.142v.117A9.126 9.126 0 0 0 9.94 22.66a9.188 9.188 0 0 1-4.12.157 9.128 9.128 0 0 0 8.523 6.333 18.306 18.306 0 0 1-11.331 3.907 18.65 18.65 0 0 1-2.178-.128 25.801 25.801 0 0 0 13.983 4.1c16.782 0 25.957-13.9 25.957-25.956 0-.392-.01-.788-.027-1.18a18.546 18.546 0 0 0 4.549-4.719l.004-.006Z"></path>
+    </symbol>
+  </defs>
+</svg>
+<svg display="none">
+  <defs>
+    <symbol id="svg-Line" width="20" height="19" viewBox="0 0 20 19">
+      <path fill-rule="evenodd" d="M10 0c5.514 0 10 3.63 10 8.091 0 1.786-.694 3.394-2.144 4.978-2.097 2.408-6.789 5.34-7.856 5.789-1.037.436-.918-.246-.87-.515l.004-.022.142-.854c.034-.254.069-.65-.032-.901-.113-.278-.555-.423-.88-.492C3.557 15.442 0 12.09 0 8.09 0 3.629 4.487 0 10 0ZM6.277 9.58H4.372V6.13a.194.194 0 0 0-.194-.195h-.702a.195.195 0 0 0-.195.194v4.345c0 .051.021.1.055.133v.002l.002.002.003.002a.193.193 0 0 0 .135.054h2.802a.194.194 0 0 0 .194-.194v-.698a.194.194 0 0 0-.194-.196Zm.99-3.645h.702c.107 0 .193.087.193.194v4.345a.194.194 0 0 1-.193.193h-.703a.195.195 0 0 1-.195-.193V6.129c0-.107.088-.194.195-.194Zm4.828 0h.7c.109 0 .196.087.196.194v4.345a.194.194 0 0 1-.195.193h-.701a.196.196 0 0 1-.05-.006h-.002a.224.224 0 0 1-.014-.005l-.006-.003-.01-.003a.095.095 0 0 1-.01-.005L12 10.643l-.012-.007-.002-.001a.194.194 0 0 1-.05-.049l-2-2.692v2.58a.192.192 0 0 1-.194.194h-.7a.195.195 0 0 1-.196-.193V6.13c0-.107.088-.194.195-.194h.709l.006.001h.008l.004.001h.007l.012.004h.003l.003.001.012.004.006.003a.113.113 0 0 1 .011.005h.004l.003.002a.14.14 0 0 1 .016.01l.004.003.006.003v.002a.114.114 0 0 1 .015.011l.004.003c.01.01.02.021.028.033L11.9 8.71V6.13c0-.107.088-.194.195-.194Zm4.769.893a.195.195 0 0 1-.194.195h-1.908v.735h1.907c.107 0 .194.087.194.193v.7a.195.195 0 0 1-.194.194h-1.907v.735h1.907c.107 0 .194.088.194.194v.699a.195.195 0 0 1-.194.194h-2.803a.196.196 0 0 1-.137-.056l-.003-.004a.192.192 0 0 1-.055-.133V6.129c0-.052.022-.1.054-.133l.004-.004.001-.001a.194.194 0 0 1 .136-.056h2.803c.107 0 .194.087.194.194v.7Z" clip-rule="evenodd"></path>
+    </symbol>
+  </defs>
+</svg>
+<svg display="none">
+  <defs>
+    <symbol id="svg-Facebook" width="18" height="32" viewBox="0 0 18 32">
+      <path d="m16.82 17.864.933-5.748h-5.835v-3.73c0-1.572.815-3.104 3.429-3.104H18V.388S15.592 0 13.29 0C8.484 0 5.342 2.753 5.342 7.736v4.38H0v5.748h5.342v13.894a22.399 22.399 0 0 0 6.576 0V17.864h4.903Z"></path>
+    </symbol>
+  </defs>
+</svg>
+<svg display="none">
+  <defs>
+    <symbol id="svg-Youtube" width="44" height="32" viewBox="0 0 44 32">
+      <path d="M42.962 5.458a5.483 5.483 0 0 0-3.867-3.872C35.682.668 22 .668 22 .668s-13.682 0-17.095.913a5.475 5.475 0 0 0-3.867 3.872C.125 8.871.125 16 .125 16s0 7.129.913 10.542a5.483 5.483 0 0 0 3.867 3.872c3.413.918 17.095.918 17.095.918s13.682 0 17.095-.918a5.475 5.475 0 0 0 3.867-3.872c.913-3.413.913-10.542.913-10.542s0-7.129-.913-10.542ZM17.654 22.543V9.457l11.328 6.494-11.328 6.592Z"></path>
+    </symbol>
+  </defs>
+</svg>
+<svg display="none">
+  <defs>
+    <symbol id="svg-X" width="12" height="12" viewBox="0 0 12 12">
+      <g clip-path="url(#a)">
+        <path d="M9.45.577h1.84L7.27 5.172 12 11.423H8.297l-2.9-3.792-3.319 3.792H.237l4.3-4.915L0 .578h3.797l2.621 3.465L9.45.577Zm-.645 9.745h1.02L3.243 1.62H2.149l6.656 8.702Z"></path>
+      </g>
+      <defs>
+        <clippath id="a">
+          <path fill="#fff" d="M0 0h12v12H0z"></path>
+        </clippath>
+      </defs>
+    </symbol>
+  </defs>
+</svg>
+<svg display="none">
+  <defs>
+    <symbol id="svg-External" width="17" height="9" viewBox="0 0 17 9">
+      <g>
+        <path d="M3.688 0h13v6h-13z"></path>
+        <path fill-rule="evenodd" d="M1.688 2h-1v6h1V2Zm13 6h-14v1h14V8Z" clip-rule="evenodd"></path>
+      </g>
+    </symbol>
+  </defs>
+</svg><div class="st-Wrapper">
+<div class="st-Content">
+
+<header class="st-Header"><a class="header-Logo" href="/avemujica/"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/logo_2.svg" alt=""/></a>  <div class="header-Hamburger"></div>
+  <div class="header-Nav">
+    <div class="nav-Overlay"></div>
+    <div class="nav-Content">
+      <nav class="nav-Global">
+        <ul class="global-List">
+          <li class="global-Item"><a class="global-Item_Link" href="/avemujica/">HOME</a></li>
+          <li class="global-Item"><a class="global-Item_Link" href="/avemujica/news/">NEWS</a></li>
+          <li class="global-Item"><a class="global-Item_Link" href="/avemujica/onair/">ON AIR</a></li>
+          <li class="global-Item"><a class="global-Item_Link" href="/avemujica/story/">STORY</a></li>
+          <li class="global-Item"><a class="global-Item_Link is-Current" href="/avemujica/character/">CHARACTER</a></li>
+          <li class="global-Item"><a class="global-Item_Link" href="/avemujica/staff-cast/">STAFF&CAST</a></li>
+          <li class="global-Item"><a class="global-Item_Link" href="/avemujica/movie/">MOVIE</a></li>
+          <li class="global-Item"><a class="global-Item_Link" href="/avemujica/special/present/"> SPECIAL</a></li>
+        </ul>
+      </nav>
+      <nav class="nav-Sns">
+        <div class="sns-Section">
+          <p class="sns-Heading">BanG Dream!</p>
+          <ul class="sns-List">
+            <li class="sns-Item"><a class="x" href="https://x.com/bang_dream_info" target="_blank">
+                <svg class="svg-X" viewBox="0 0 12 12">
+                  <use xlink:href="#svg-X"></use>
+                </svg></a></li>
+            <li class="sns-Item"><a class="youtube" href="https://www.youtube.com/@bang_dream_official" target="_blank">
+                <svg class="svg-Youtube" viewBox="0 0 44 32">
+                  <use xlink:href="#svg-Youtube"></use>
+                </svg></a></li>
+          </ul>
+        </div>
+        <div class="sns-Section">
+          <p class="sns-Heading">Ave Mujica</p>
+          <ul class="sns-List">
+            <li class="sns-Item"><a class="x" href="https://twitter.com/BDP_AveMujica" target="_blank">
+                <svg class="svg-X" viewBox="0 0 12 12">
+                  <use xlink:href="#svg-X"></use>
+                </svg></a></li>
+            <li class="sns-Item"><a class="youtube" href="https://www.youtube.com/@bang_dream_AveMujica" target="_blank">
+                <svg class="svg-Youtube" viewBox="0 0 44 32">
+                  <use xlink:href="#svg-Youtube"></use>
+                </svg></a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header><main class="st-Main"><div class="sub-Wrapper">
+  <div class="sub-Layout">
+    <div class="sub-Heading character-Heading">
+      <div class="heading-Bg"></div>
+      <p class="heading-Content"><span class="heading-Main">CHARACTER</span><span class="heading-Sub">キャラクター</span></p>
+    </div>
+    <div class="sub-Body character-Body">
+      <div class="character-Detail sakiko">
+        <div class="detail-Layout">
+          <div class="detail-Content">
+            <div class="detail-Visual">
+              <div class="visual-Content">
+                <div class="visual-Image">
+                  <div class="swiper">
+                    <ul class="swiper-wrapper">                      <li class="swiper-slide"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/img_sakiko_1.png" alt=""/></li>                      <li class="swiper-slide"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/img_sakiko_2.png" alt=""/></li>                    </ul>
+                    <div class="swiper-nav">                      <p>VISUAL</p>                      <div class="swiper-pagination"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="detail-Profile">
+              <div class="profile-Content">                <div class="band">
+                  <p class="logo avemujica"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/logo_avemujica_white.svg" alt=""/></p>                  <p class="role">Key.</p>                </div>                <h1 class="name"><span class="real-name"><span class="letters">豊川 祥子</span></span><span class="band-name"><span class="letters">オブリビオニス</span></span></h1>
+                <p class="roman"><span class="real-name"><span class="letters">Sakiko Togawa</span></span><span class="band-name"><span class="letters">Oblivionis</span></span></p>
+                <p class="cv"><span class="cv-Inner"><span class="label">CV.</span>高尾 奏音</span></p>
+                <div class="introduction">
+                  <div class="introduction-item is-current"><p>羽丘女子学園の高校1年生。豊川グループの令嬢であり、気品のある言葉遣いで話す。メンバー全員の人生を預かる覚悟でAve Mujicaを結成した。Ave Mujicaの世界観を守るべく、心血を注ぐ。</p></div>                  <div class="introduction-item"><p>Ave Mujicaのキーボード担当。"我、忘却を恐れるなかれ"</p></div>                </div>
+              </div>
+            </div>
+            <div class="detail-Nav">
+              <div class="nav-List">
+                <ul class="list-Main">
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/uika/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_uika.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/mutsumi/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_mutsumi.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/umiri/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_umiri.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/nyamu/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_nyamu.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link is-Current" href="/avemujica/character/sakiko/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_sakiko.jpg" alt=""/></div></a></li>
+                </ul>
+                <ul class="list-Sub">
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/tomori/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_tomori.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/anon/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_anon.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/rana/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_rana.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/soyo/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_soyo.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/taki/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_taki.jpg" alt=""/></div></a></li>
+                  <li class="list-Item"><a class="item-Link" href="/avemujica/character/mana/">
+                      <div class="item-Thumbnail"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/character/nav_mana.jpg" alt=""/></div></a></li>
+                </ul>
+              </div>
+              <div class="nav-Back"><a href="/avemujica/character/">BACK TO LIST</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></main>
+
+<footer class="st-Footer">
+  <div class="footer-Layout">
+    <div class="footer-Content">
+      <div class="footer-Nav"><a class="nav-Logo" href="/avemujica/"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/logo_2.svg" alt=""/></a>
+        <div class="nav-Menu">
+          <nav class="nav-Global">
+            <ul class="global-List">
+              <li class="global-Item"><a class="global-Item_Link" href="/avemujica/">HOME</a></li>
+              <li class="global-Item"><a class="global-Item_Link" href="/avemujica/news/">NEWS</a></li>
+              <li class="global-Item"><a class="global-Item_Link" href="/avemujica/onair/">ON AIR</a></li>
+              <li class="global-Item"><a class="global-Item_Link" href="/avemujica/story/">STORY</a></li>
+              <li class="global-Item"><a class="global-Item_Link is-Current" href="/avemujica/character/">CHARACTER</a></li>
+              <li class="global-Item"><a class="global-Item_Link" href="/avemujica/staff-cast/">STAFF&CAST</a></li>
+              <li class="global-Item"><a class="global-Item_Link" href="/avemujica/movie/">MOVIE</a></li>
+              <li class="global-Item"><a class="global-Item_Link" href="/avemujica/special/present/">SPECIAL</a></li>
+            </ul>
+          </nav>
+          <nav class="nav-Sns">
+            <div class="sns-Section">
+              <p class="sns-Heading">BanG Dream!</p>
+              <ul class="sns-List">
+                <li class="sns-Item"><a class="x" href="https://x.com/bang_dream_info" target="_blank">
+                    <svg class="svg-X" viewBox="0 0 12 12">
+                      <use xlink:href="#svg-X"></use>
+                    </svg></a></li>
+                <li class="sns-Item"><a class="youtube" href="https://www.youtube.com/@bang_dream_official" target="_blank">
+                    <svg class="svg-Youtube" viewBox="0 0 44 32">
+                      <use xlink:href="#svg-Youtube"></use>
+                    </svg></a></li>
+              </ul>
+            </div>
+            <div class="sns-Section">
+              <p class="sns-Heading">Ave Mujica</p>
+              <ul class="sns-List">
+                <li class="sns-Item"><a class="x" href="https://twitter.com/BDP_AveMujica" target="_blank">
+                    <svg class="svg-X" viewBox="0 0 12 12">
+                      <use xlink:href="#svg-X"></use>
+                    </svg></a></li>
+                <li class="sns-Item"><a class="youtube" href="https://www.youtube.com/@bang_dream_AveMujica" target="_blank">
+                    <svg class="svg-Youtube" viewBox="0 0 44 32">
+                      <use xlink:href="#svg-Youtube"></use>
+                    </svg></a></li>
+              </ul>
+            </div>
+          </nav>
+          <div class="nav-Share sw-Share">
+            <p class="share-Heading">SHARE</p>
+            <ul class="share-List">              <li class="share-Item"><a class="twitter" href="https://twitter.com/intent/tweet?url=https://anime.bang-dream.com/avemujica/&amp;text=%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8CBanG+Dream%21+Ave+Mujica%E3%80%8D%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88" target="_blank" rel="noopener noreferrer">
+                  <svg class="svg-X" viewBox="0 0 12 12">
+                    <use xlink:href="#svg-X"></use>
+                  </svg></a></li>
+              <li class="share-Item"><a class="line" href="https://line.me/R/msg/text/?%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8CBanG%20Dream%21%20Ave%20Mujica%E3%80%8D%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%20https%3A%2F%2Fanime.bang-dream.com%2Favemujica%2F" target="_blank" rel="noopener noreferrer">
+                  <svg class="svg-Line" viewBox="0 0 20 19">
+                    <use xlink:href="#svg-Line"></use>
+                  </svg></a></li>
+              <li class="share-Item"><a class="facebook" href="https://www.facebook.com/sharer.php?quote=%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8CBanG%20Dream%21%20Ave%20Mujica%E3%80%8D%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88&u=https://anime.bang-dream.com/avemujica/" target="_blank">
+                  <svg class="svg-Facebook" viewBox="0 0 18 32">
+                    <use xlink:href="#svg-Facebook"></use>
+                  </svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-Link"><a class="link-Portal" href="https://bang-dream.com/" target="_blank"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/footer/logo_bang-dream.png" alt=""/></a>
+        <ul class="link-List">
+          <li class="link-Item bushiroad"><a href="https://bushiroad.com/" target="_blank"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/footer/logo_bushiroad.png" alt=""/></a></li>
+          <li class="link-Item tokyomx"><a href="https://s.mxtv.jp/index.html" target="_blank"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/footer/logo_tokyomx.png" alt=""/></a></li>
+          <li class="link-Item gsc"><a href="https://www.goodsmile.info/" target="_blank"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/footer/logo_gsc.png" alt=""/></a></li>
+          <li class="link-Item horipro"><a href="https://www.horipro.co.jp/" target="_blank"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/footer/logo_horipro.png" alt=""/></a></li>
+          <li class="link-Item usp"><a href="https://uspi.jp/" target="_blank"><img src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/images/common/footer/logo_usp.png" alt=""/></a></li>
+        </ul>
+      </div>
+      <div class="footer-SubNav">
+        <ul class="subNav-List">
+          <li class="subNav-Item"><a href="https://bang-dream.com/" target="_blank">BanG Dream!公式サイト</a></li>
+          <li class="subNav-Item"><a href="https://bushiroad.co.jp/privacy" target="_blank">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+      <div class="footer-Copyright">
+        <p>掲載の記事・写真・イラスト等のすべてのコンテンツの<br class="block-Sp"/>無断複写・転載を禁じます。</p>
+        <p>©BanG Dream! Project</p>
+      </div>
+    </div>
+  </div>
+</footer></div>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/avemujica\/*"},{"not":{"href_matches":["\/avemujica\/wordpress\/wp-*.php","\/avemujica\/wordpress\/wp-admin\/*","\/avemujica\/wordpress\/wp-content\/uploads\/*","\/avemujica\/wordpress\/wp-content\/*","\/avemujica\/wordpress\/wp-content\/plugins\/*","\/avemujica\/wordpress\/wp-content\/themes\/avemujica_0102\/*","\/avemujica\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+<script src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/js/common/lib.js?ver=20261130070248"></script>
+<script src="https://anime.bang-dream.com/avemujica/wordpress/wp-content/themes/avemujica_0102/assets/js/common/app.bundle.js?ver=20261130070248"></script></body>
+</html>

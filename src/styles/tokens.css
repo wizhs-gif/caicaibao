@@ -1,0 +1,16 @@
+@font-face{font-family:CCB Display;src:url('../../assets/fonts/smiley/SmileySans-Oblique.ttf.woff2') format('woff2');font-display:swap;font-weight:100 900}
+@font-face{font-family:CCB Body;src:url('../../assets/fonts/ccb-body.woff2') format('woff2');font-display:swap;font-weight:100 900}
+@font-face{font-family:CCB Broadcast;src:url('../../assets/fonts/ccb-broadcast.woff2') format('woff2');font-display:swap;font-weight:700}
+:root{
+ --font-display:'CCB Display','CCB Body',sans-serif;
+ --font-body:'CCB Body','Microsoft YaHei',sans-serif;
+ --font-number:'CCB Broadcast','Arial Narrow',sans-serif;
+ --font-label:'CCB Broadcast','CCB Body',sans-serif;
+ --bg:#070b12;--bg-secondary:#0c1421;--panel:#111f30;--panel-raised:#1a2c41;
+ --blue:#46b8f5;--blue-highlight:#b3eeff;--red:#ff655f;--red-highlight:#ffc2ac;--gold:#e5be79;
+ --text:#edf3fa;--muted:#9aaec2;--disabled:#596a7d;--danger:#ff7c70;--success:#76deb6;
+ --line:#2c4159;--line-faint:#1d2d40;--lime:var(--gold);--ease-out:cubic-bezier(.22,1,.36,1);
+ --cut:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));
+ --ui-quick:180ms;--ui-normal:480ms;--ui-dramatic:1100ms;--ui-ease:cubic-bezier(.22,1,.36,1);
+ color-scheme:dark;font-family:var(--font-body);font-size:14px;line-height:1.65;background:var(--bg);color:var(--text)
+}
