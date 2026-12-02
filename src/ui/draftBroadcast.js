@@ -6,6 +6,8 @@ import { characterArt } from '../animations/animationPresets.js';
 import { esc, icon, roles, franchises } from './views.js';
 
 export const teamNames = { blue: '不设限战队', red: '破局者战队' };
+// portrait-atlas.webp uses the registration order in characterAssets.js.
+const candidateSpriteIds = Object.keys(characterArt);
 export function draftArt(id, mode = 'portrait') {
   const c = characterById[id], art = characterArt[id];
   return art ? `<img data-body="${art.body==='half'?'half':'full'}" src="${art[mode]}" alt="${esc(c.name)}" draggable="false">` : `<span class="draft-monogram" style="--portrait-color:${c.color}" aria-label="${esc(c.name)}角色徽记"><b>${esc(c.name.slice(0,2))}</b><small>${roles[c.role]}</small></span>`;
@@ -31,7 +33,8 @@ export function teamRoster(draft,team) {
 export function candidatePool(draft,filter,selected,busy=false) {
   return characters.filter(c=>filter==='all'||c.franchise===filter).map(c=>{
     const entry=draft.history.find(h=>h.id===c.id),globalBan=draft.globalBans.includes(c.id),unavailable=globalBan||Boolean(entry);
-    return `<button class="draft-candidate ${globalBan||entry?.type==='ban'?'banned':''} ${entry?.team||''}" data-draft-action="select" data-id="${c.id}" ${unavailable?'disabled':''} aria-disabled="${unavailable||busy||draft.turn?.team!=='blue'}" aria-pressed="${selected===c.id}" aria-label="${esc(c.name)}，${roles[c.role]}${globalBan?'，全局禁用':entry?`，${entry.type==='ban'?'已禁用':'已锁定'}`:''}"><span class="draft-candidate-art">${draftArt(c.id)}${globalBan?'<span class="draft-candidate-state">全局禁用</span>':entry?`<span class="draft-candidate-state">${entry.type==='ban'?'BAN':entry.team==='blue'?'蓝方':'红方'}</span>`:''}</span><strong>${esc(c.name)}</strong></button>`;
+    const spriteIndex=candidateSpriteIds.indexOf(c.id),spriteX=(spriteIndex%8)/7*100,spriteY=Math.floor(spriteIndex/8)/3*100;
+    return `<button class="draft-candidate ${globalBan||entry?.type==='ban'?'banned':''} ${entry?.team||''}" data-draft-action="select" data-id="${c.id}" ${unavailable?'disabled':''} aria-disabled="${unavailable||busy||draft.turn?.team!=='blue'}" aria-pressed="${selected===c.id}" aria-label="${esc(c.name)}，${roles[c.role]}${globalBan?'，全局禁用':entry?`，${entry.type==='ban'?'已禁用':'已锁定'}`:''}"><span class="draft-candidate-art"><span class="draft-candidate-sprite" style="--sprite-x:${spriteX}%;--sprite-y:${spriteY}%"></span>${globalBan?'<span class="draft-candidate-state">全局禁用</span>':entry?`<span class="draft-candidate-state">${entry.type==='ban'?'BAN':entry.team==='blue'?'蓝方':'红方'}</span>`:''}</span><strong>${esc(c.name)}</strong></button>`;
   }).join('');
 }
 export function heroMarkup(id) {

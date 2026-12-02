@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node server.mjs",
     "test": "node --test tests/*.test.js",
-    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --outfile=src/app.bundle.js && esbuild src/styles/index.css --bundle --minify --external:*.woff2 --external:*.svg --outfile=src/styles/app.bundle.css"
+    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --outfile=src/app.bundle.js && esbuild src/styles/index.css --bundle --minify --external:*.woff2 --external:*.svg --external:*.webp --outfile=src/styles/app.bundle.css"
   },
   "devDependencies": { "esbuild": "0.28.2" },
   "engines": { "node": ">=20" }

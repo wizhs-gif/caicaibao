@@ -822,6 +822,15 @@ main:has(.draft-broadcast) {
   display: block;
   transition: transform .18s;
 }
+.draft-candidate-sprite {
+  display: block;
+  height: 100%;
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  background: url('../../assets/characters/portrait-atlas.webp') var(--sprite-x) var(--sprite-y) / 800% 400% no-repeat;
+  transition: transform .18s;
+}
 .draft-candidate>strong {
   display: block;
   line-height: 22px;
@@ -837,7 +846,7 @@ main:has(.draft-broadcast) {
   border-color: #8aabbc !important;
   transform: translateY(-2px);
 }
-.draft-candidate:not(:disabled):hover img {
+.draft-candidate:not(:disabled):hover .draft-candidate-sprite {
   transform: scale(1.08);
 }
 .draft-candidate[aria-pressed="true"] {
@@ -850,7 +859,7 @@ main:has(.draft-broadcast) {
 .draft-candidate:disabled {
   opacity: .45 !important;
 }
-.draft-candidate:disabled img {
+.draft-candidate:disabled .draft-candidate-sprite {
   filter: grayscale(.9);
 }
 .draft-candidate-state {
