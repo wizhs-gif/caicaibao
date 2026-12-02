@@ -68,6 +68,8 @@ BP 音乐以及所有角色的主题音乐已预留配置；同一角色的大�
 
 网页可部署到任何普通静态服务器，不依赖 Node 后端。已有 Node 启动器仅用于本地预览和测试；也可在项目目录运行 `python -m http.server 4173 --bind 127.0.0.1`。
 
+网页入口使用已提交的 `src/app.bundle.js` 与 `src/styles/app.bundle.css`，减少首次访问时的请求数。修改 `src/` 中的 JavaScript 或 CSS 后，使用 Node.js 20+ 运行 `npm install` 和 `npm run build`，再提交生成的文件；浏览器运行游戏不需要 Node.js。
+
 本地游戏没有自动存档；刷新或返回大厅会重置当前系列赛，离开进行中对局会有提示。数据导出用于调试和复现信息保存，当前不提供导入回放入口。
 
 本次素材与动效升级的文件、接口、事件映射和实际验证结果见 `docs/MOTION-DELIVERY.md`；早期主体实现记录见 `docs/DELIVERY.md`。本轮仅做桌面验证，不做手机端验证。32 人实现与测试交付见 `docs/ROSTER32-DELIVERY.md`。

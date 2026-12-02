@@ -8,23 +8,23 @@ export const characterAssets = Object.freeze({
     "body": "half"
   },
   "faker": {
-    "battle": "assets/characters/faker/battle.png",
+    "battle": "assets/characters/faker/battle.webp",
     "portrait": "assets/characters/faker/portrait.png",
-    "select": "assets/characters/faker/battle.png",
+    "select": "assets/characters/faker/battle.webp",
     "rights": "待确认授权",
     "body": "half"
   },
   "bin": {
-    "battle": "assets/characters/bin/battle.png",
+    "battle": "assets/characters/bin/battle.webp",
     "portrait": "assets/characters/bin/portrait.png",
-    "select": "assets/characters/bin/battle.png",
+    "select": "assets/characters/bin/battle.webp",
     "rights": "待确认授权",
     "body": "half"
   },
   "jamie": {
-    "battle": "assets/characters/jamie/battle.png",
+    "battle": "assets/characters/jamie/battle.webp",
     "portrait": "assets/characters/jamie/portrait.png",
-    "select": "assets/characters/jamie/battle.png",
+    "select": "assets/characters/jamie/battle.webp",
     "rights": "待确认授权",
     "body": "full"
   },
