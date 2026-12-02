@@ -828,7 +828,7 @@ main:has(.draft-broadcast) {
   max-width: 100%;
   aspect-ratio: 1;
   margin-inline: auto;
-  background: url('../../assets/characters/portrait-atlas.webp') var(--sprite-x) var(--sprite-y) / 800% 400% no-repeat;
+  background: url('../../assets/characters/portrait-atlas-80.webp') var(--sprite-x) var(--sprite-y) / 800% 400% no-repeat;
   transition: transform .18s;
 }
 .draft-candidate>strong {

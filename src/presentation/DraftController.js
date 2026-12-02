@@ -8,7 +8,7 @@ import { broadcastShell,teamRoster,candidatePool,timeline,finalLineups } from '.
 export class DraftController {
   constructor(host,draft,{onReady,onDetail,onError}={}) {
     this.host=host;this.draft=draft;this.onReady=onReady;this.onDetail=onDetail;this.onError=onError;
-    this.selected=null;this.filter='all';this.busy=false;this.pauses=new Set();this.destroyed=false;
+    this.selected=null;this.filter='all';this.busy=false;this.pauses=new Set();this.destroyed=false;this.previewTimer=0;
     host.innerHTML=broadcastShell(draft);this.root=host.firstElementChild;this.animator=new DraftAnimator(this.root);
     this.clock=new DraftClock();this.abort=new AbortController();const options={signal:this.abort.signal};
     this.root.addEventListener('click',e=>this.click(e),options);
@@ -27,6 +27,7 @@ export class DraftController {
   startTurn(){
     if(this.destroyed)return;
     if(this.draft.complete){this.complete();return;}
+    this.clearPreview();
     this.busy=false;this.selected=null;this.displayId=this.draft.available[0];
     const now=performance.now();this.clock.reset(this.draft.history.length,now,this.draft.turn.type==='ban'?30000:35000);
     if(this.pauses.size)this.clock.pause(now);
@@ -58,9 +59,12 @@ export class DraftController {
   preview(event){
     if(this.busy||this.draft.complete)return;
     const b=event.target.closest('[data-draft-action="select"]');if(!b||b.disabled||b.contains(event.relatedTarget))return;
-    this.displayId=b.dataset.id;this.animator.showCharacter(this.displayId,false);this.animator.beep('hover');
+    this.displayId=b.dataset.id;this.clearPreview();
+    const id=this.displayId;
+    this.previewTimer=setTimeout(()=>{this.previewTimer=0;if(!this.destroyed&&!this.busy&&!this.draft.complete&&this.displayId===id){this.animator.showCharacter(id,false);this.animator.beep('hover');}},140);
   }
-  restorePreview(){if(!this.busy&&!this.draft.complete){this.displayId=this.selected||this.draft.available[0];this.animator.showCharacter(this.displayId,false);}}
+  clearPreview(){clearTimeout(this.previewTimer);this.previewTimer=0;}
+  restorePreview(){this.clearPreview();if(!this.busy&&!this.draft.complete){this.displayId=this.selected||this.draft.available[0];this.animator.showCharacter(this.displayId,false);}}
   cancel(){if(this.busy||this.draft.complete)return;this.selected=null;this.restorePreview();this.updatePool();this.updateControls();}
   async click(event){
     const b=event.target.closest('[data-draft-action]');if(!b||b.disabled)return;
@@ -69,7 +73,7 @@ export class DraftController {
       if(action==='ready'){if(this.draft.complete)this.onReady();return;}
       if(this.draft.complete)return;
       switch(action){
-        case 'select':if(!this.busy&&!this.pauses.size&&this.draft.turn.team==='blue'&&this.draft.available.includes(b.dataset.id)){this.selected=b.dataset.id;this.displayId=this.selected;this.animator.showCharacter(this.selected,true);this.animator.beep('hover');this.root.querySelectorAll('.draft-candidate').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.id===this.selected)));this.updateControls();}break;
+        case 'select':if(!this.busy&&!this.pauses.size&&this.draft.turn.team==='blue'&&this.draft.available.includes(b.dataset.id)){this.clearPreview();this.selected=b.dataset.id;this.displayId=this.selected;this.animator.showCharacter(this.selected,true);this.animator.beep('hover');this.root.querySelectorAll('.draft-candidate').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.id===this.selected)));this.updateControls();}break;
         case 'confirm':if(!this.busy&&!this.pauses.size&&this.draft.turn.team==='blue'&&this.selected)this.commit(false);break;
         case 'cancel':this.cancel();break;
         case 'filter':this.filter=b.dataset.id;this.updatePool();break;
@@ -83,6 +87,7 @@ export class DraftController {
   }
   commit(auto=false){
     if(this.busy||this.draft.complete||this.destroyed)return;
+    this.clearPreview();
     this.busy=true;const turn={...this.draft.turn};
     const index=(turn.type==='ban'?this.draft.bans[turn.team]:this.draft.teams[turn.team]).length;
     // Commit exactly once through the existing rules. Visual callbacks never mutate draft state.
@@ -127,9 +132,10 @@ export class DraftController {
     for(const [key,value] of [['motion',p.motion],['sound',p.sound]]){const b=this.root.querySelector(`[data-draft-action="${key}"]`);if(b){b.textContent=`${key==='motion'?'动效':'音效'}：${value?'开':'关'}`;b.setAttribute('aria-pressed',String(value));}}
   }
   complete(){
+    this.clearPreview();
     this.finalized=true;this.animator.beep('complete');this.animator.clear();this.animator.observer.disconnect();
     this.root.innerHTML=finalLineups(this.draft);this.root.classList.add('is-complete');
     this.root.querySelector('[data-draft-action="ready"]').focus({preventScroll:true});
   }
-  destroy(){this.destroyed=true;cancelAnimationFrame(this.frame);this.abort.abort();this.animator.destroy();}
+  destroy(){this.destroyed=true;this.clearPreview();cancelAnimationFrame(this.frame);this.abort.abort();this.animator.destroy();}
 }

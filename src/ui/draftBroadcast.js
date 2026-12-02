@@ -6,11 +6,11 @@ import { characterArt } from '../animations/animationPresets.js';
 import { esc, icon, roles, franchises } from './views.js';
 
 export const teamNames = { blue: '不设限战队', red: '破局者战队' };
-// portrait-atlas.webp uses the registration order in characterAssets.js.
+// The candidate atlas uses the registration order in characterAssets.js.
 const candidateSpriteIds = Object.keys(characterArt);
-export function draftArt(id, mode = 'portrait') {
+export function draftArt(id, mode = 'portrait', priority = false) {
   const c = characterById[id], art = characterArt[id];
-  return art ? `<img data-body="${art.body==='half'?'half':'full'}" src="${art[mode]}" alt="${esc(c.name)}" draggable="false">` : `<span class="draft-monogram" style="--portrait-color:${c.color}" aria-label="${esc(c.name)}角色徽记"><b>${esc(c.name.slice(0,2))}</b><small>${roles[c.role]}</small></span>`;
+  return art ? `<img data-body="${art.body==='half'?'half':'full'}" src="${art[mode]}" alt="${esc(c.name)}" draggable="false" decoding="async"${priority?' fetchpriority="high"':''}>` : `<span class="draft-monogram" style="--portrait-color:${c.color}" aria-label="${esc(c.name)}角色徽记"><b>${esc(c.name.slice(0,2))}</b><small>${roles[c.role]}</small></span>`;
 }
 export function broadcastShell(draft) {
   return `<section class="draft-broadcast" id="draft-broadcast" aria-label="赛事禁选舞台">
@@ -37,9 +37,9 @@ export function candidatePool(draft,filter,selected,busy=false) {
     return `<button class="draft-candidate ${globalBan||entry?.type==='ban'?'banned':''} ${entry?.team||''}" data-draft-action="select" data-id="${c.id}" ${unavailable?'disabled':''} aria-disabled="${unavailable||busy||draft.turn?.team!=='blue'}" aria-pressed="${selected===c.id}" aria-label="${esc(c.name)}，${roles[c.role]}${globalBan?'，全局禁用':entry?`，${entry.type==='ban'?'已禁用':'已锁定'}`:''}"><span class="draft-candidate-art"><span class="draft-candidate-sprite" style="--sprite-x:${spriteX}%;--sprite-y:${spriteY}%"></span>${globalBan?'<span class="draft-candidate-state">全局禁用</span>':entry?`<span class="draft-candidate-state">${entry.type==='ban'?'BAN':entry.team==='blue'?'蓝方':'红方'}</span>`:''}</span><strong>${esc(c.name)}</strong></button>`;
   }).join('');
 }
-export function heroMarkup(id) {
+export function heroMarkup(id, priority = false) {
   const c=characterById[id];
-  return `<div class="draft-hero-layer" data-character="${id}" style="--hero-color:${c.color}"><div class="draft-hero-copy"><span class="draft-hero-kicker">${icon(c.role,19)} ${franchises[c.franchise]} / ${roles[c.role]}</span><h2>${esc(c.name)}</h2><p>${esc(c.description)}</p><div class="draft-hero-ability"><span>ULTIMATE</span><strong>${esc(c.ultimate.name)}</strong><small>${esc(c.ultimate.description)}</small></div><div class="draft-hero-stats"><span>ATK <b>${c.stats.atk}</b></span><span>DEF <b>${c.stats.def}</b></span><span>SPD <b>${c.stats.spd}</b></span></div></div><div class="draft-hero-art ${characterArt[id]?'':'no-art'}">${draftArt(id,'battle')}${!characterArt[id]?'<span class="draft-art-note">角色徽记 / 暂无立绘</span>':''}</div></div>`;
+  return `<div class="draft-hero-layer" data-character="${id}" style="--hero-color:${c.color}"><div class="draft-hero-copy"><span class="draft-hero-kicker">${icon(c.role,19)} ${franchises[c.franchise]} / ${roles[c.role]}</span><h2>${esc(c.name)}</h2><p>${esc(c.description)}</p><div class="draft-hero-ability"><span>ULTIMATE</span><strong>${esc(c.ultimate.name)}</strong><small>${esc(c.ultimate.description)}</small></div><div class="draft-hero-stats"><span>ATK <b>${c.stats.atk}</b></span><span>DEF <b>${c.stats.def}</b></span><span>SPD <b>${c.stats.spd}</b></span></div></div><div class="draft-hero-art ${characterArt[id]?'':'no-art'}">${draftArt(id,'battle',priority)}${!characterArt[id]?'<span class="draft-art-note">角色徽记 / 暂无立绘</span>':''}</div></div>`;
 }
 export function timeline(draft) {
   return draft.schedule.map(({team,type},i)=>{const h=draft.history[i];return `<li class="${team} ${h?'done':''} ${i===draft.history.length?'current':''}" title="${h?`${h.team==='blue'?'蓝方':'红方'}${h.type==='ban'?'禁用':'选择'} ${characterById[h.id].name}`:`${team==='blue'?'蓝方':'红方'} ${type.toUpperCase()}`}"><span>${String(i+1).padStart(2,'0')}</span><b>${h?esc(characterById[h.id].name):type.toUpperCase()}</b>${h?icon(type==='ban'?'ban':'check',10):''}</li>`;}).join('');

@@ -22,18 +22,26 @@ export class DraftAnimator {
   showCharacter(id,full=false) {
     if(!id)return;
     if(id===this.heroId){
-      if(full)this.animate(this.root.querySelector('.draft-hero-layer:last-child .draft-hero-art'),[{opacity:.65,transform:'translateX(22px) scale(.96)'},{opacity:1,transform:'translateX(0) scale(1)'}],{duration:700});
+      if(full&&this.root.querySelector('.draft-hero-layer:last-child')?.dataset.ready==='true')this.animate(this.root.querySelector('.draft-hero-layer:last-child .draft-hero-art'),[{opacity:.65,transform:'translateX(22px) scale(.96)'},{opacity:1,transform:'translateX(0) scale(1)'}],{duration:700});
       return;
     }
     this.heroId=id;const host=this.root.querySelector('#draft-hero');
-    const old=host.lastElementChild;
-    // Rapid hovering retains at most the outgoing and incoming layers.
-    for(const track of [...this.tracks])if(track.a.effect?.target?.classList.contains('draft-hero-layer')){track.a.cancel();track.cleanup();this.tracks.delete(track);}
-    while(host.children.length>1)host.firstElementChild.remove();
-    host.insertAdjacentHTML('beforeend',heroMarkup(id));const next=host.lastElementChild;
+    for(const track of [...this.tracks])if(track.a.effect?.target?.closest?.('#draft-hero')){track.a.cancel();track.cleanup();this.tracks.delete(track);}
+    const old=[...host.children].reverse().find(node=>node.dataset.ready==='true');
+    for(const node of [...host.children])if(node!==old)node.remove();
+    host.insertAdjacentHTML('beforeend',heroMarkup(id,full));const next=host.lastElementChild;
     this.root.style.setProperty('--hero-color',characterById[id].color);
-    if(old)this.animate(old,[{opacity:1,transform:'translateX(0)'},{opacity:0,transform:full?'translateX(-45px)':'none'}],{duration:full?400:220},()=>old.remove());
-    this.animate(next,[{opacity:0,transform:full?'translateX(60px) scale(.94)':'none'},{opacity:1,transform:'translateX(0) scale(1)'}],{duration:full?900:280});
+    if(old)old.querySelector('.draft-hero-copy').style.opacity='0';
+    const art=next.querySelector('.draft-hero-art'),image=art.querySelector('img');
+    art.style.opacity='0';
+    const reveal=()=>{
+      if(!next.isConnected||this.heroId!==id)return;
+      next.dataset.ready='true';
+      if(old)this.animate(old,[{opacity:1},{opacity:0}],{duration:full?400:220},()=>old.remove());
+      this.animate(art,[{opacity:0},{opacity:1}],{duration:full?700:360},()=>{art.style.opacity='';});
+    };
+    if(image&&!image.complete){image.addEventListener('load',reveal,{once:true});image.addEventListener('error',reveal,{once:true});}
+    else reveal();
   }
   phase(team,type){
     this.root.dataset.team=team;this.root.dataset.phase=type;

@@ -2,7 +2,7 @@
 
 ## 页面加载用派生文件（2026-12-02）
 
-`src/data/characterAssets.js` 引用的角色 WebP 由同目录 PNG 以原像素尺寸转换，保留透明通道；原 PNG 仍在本地。`assets/characters/portrait-atlas.webp` 按 `characterAssets.js` 注册顺序，将 32 张头像排为 8 列、4 行，用于 BP 候选区。它们沿用各自 PNG 的来源和授权状态，转换格式不改变使用许可。
+`src/data/characterAssets.js` 引用的角色 WebP 由同目录 PNG 以原像素尺寸转换，保留透明通道；原 PNG 仍在本地。BP 候选区使用 `assets/characters/portrait-atlas-80.webp`：按 `characterAssets.js` 注册顺序，将 32 张头像排为 8 列、4 行，每格 80×80。该图集仅供小尺寸候选格使用，中央战斗立绘保持原像素尺寸。派生文件沿用各自 PNG 的来源和授权状态，转换格式不改变使用许可。
 
 采集日期：2026-11-30。本项目本地开发预览使用；未获得再分发或商业使用授权。以下均从原始官方页面找到文件地址，未使用搜索缩略图、未绕过访问限制、未调用图像生成模型。**官方可下载不等于自由商用；五项均为授权待确认。**
 
